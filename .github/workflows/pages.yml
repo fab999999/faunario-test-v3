@@ -22,6 +22,7 @@ jobs:
       - name: Extract site package
         run: |
           mkdir -p site
+          if ls faunario-test-v3-pacchetto.zip.part-* >/dev/null 2>&1; then cat faunario-test-v3-pacchetto.zip.part-* > faunario-test-v3-pacchetto.zip; fi
           unzip -q faunario-test-v3-pacchetto.zip -d site
           rm -f site/LEGGIMI.txt
       - uses: actions/configure-pages@v5
