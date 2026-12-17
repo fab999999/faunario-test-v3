@@ -1,1 +1,1 @@
-# Vistafauna test V7
+# Pocket Sighting test V8
