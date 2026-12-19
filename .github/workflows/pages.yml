@@ -25,6 +25,7 @@ jobs:
           if ls faunario-test-v3-pacchetto.zip.part-* >/dev/null 2>&1; then cat faunario-test-v3-pacchetto.zip.part-* > faunario-test-v3-pacchetto.zip; fi
           unzip -q faunario-test-v3-pacchetto.zip -d site
           rm -f site/LEGGIMI.txt
+          cp index.html site/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
